@@ -1,1 +1,1 @@
-Welcome to the system2.0 wiki!
+Welcome to the systemX wiki!
